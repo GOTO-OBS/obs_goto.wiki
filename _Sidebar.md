@@ -6,6 +6,6 @@
 
 [LSST Commands](https://github.com/GOTO-OBS/obs_goto/wiki/LSST-Commands)
 
-[Data Products](https://github.com/GOTO-OBS/obs_goto/wiki/Data-Products)
+[Accessing data](https://github.com/GOTO-OBS/obs_goto/wiki/Accessing-Data)
 
 [Results](https://github.com/GOTO-OBS/obs_goto/wiki/Results)
