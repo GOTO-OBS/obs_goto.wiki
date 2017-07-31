@@ -1,4 +1,4 @@
-# LSST Software Stack and GOTO
+# GOTO with the LSST Software Stack
 
 These wiki pages describe our work in using the LSST Software Stack to reduce and analyse GOTO data. Included in this wiki are:
 * instructions on how to install the LSST stack;
