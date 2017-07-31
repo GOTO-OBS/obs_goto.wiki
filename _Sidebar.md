@@ -1,3 +1,5 @@
+[Home](https://github.com/GOTO-OBS/obs_goto/wiki/Home)
+
 [Installation](https://github.com/GOTO-OBS/obs_goto/wiki/Installation)
 
 [OBS Package](https://github.com/GOTO-OBS/obs_goto/wiki/OBS-Package)
