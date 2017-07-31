@@ -1,4 +1,4 @@
-[Home](https://github.com/GOTO-OBS/obs_goto/wiki/Home)
+[Home](https://github.com/GOTO-OBS/obs_goto/wiki/)
 
 [Installation](https://github.com/GOTO-OBS/obs_goto/wiki/Installation)
 
