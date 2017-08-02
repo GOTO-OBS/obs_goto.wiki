@@ -15,7 +15,7 @@ While the first two (aperture and PSF) work well for point sources, they typical
 
 The following plots show the input vs. output magnitudes obtain by running LSS on the simulated image: `GOTO_01_20170525_0001_01.fits` using v13.0 of the stack. These are the output photometry obtained by running `singleFrameDriver.py` with commit XXXX of `obs_goto`.
 
-First aperture photometry using a 12 pixel diameter (i.e., ~15 arcsec diameter) aperture:
+First, aperture photometry using a 12 pixel diameter (i.e., ~15 arcsec diameter) aperture:
 ![](https://github.com/GOTO-OBS/obs_goto_results/blob/master/Images/ap_mags.png)
 
 
