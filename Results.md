@@ -17,7 +17,7 @@ The following plots show the input vs. output magnitudes obtain by running LSS o
 
 First, aperture photometry using a 12 pixel diameter (i.e., ~15 arcsec diameter) aperture:
 ![](https://github.com/GOTO-OBS/obs_goto/wiki/Images/ap_mags.png)
-There's clearly something odd going on around 16th mag; we've not determined what's going on here. It's possible that for bright sources, some of the flux extends outside the aperture, leading to flux loss, but I don't know why this would like to such an abrupt break. Any ideas?
+There's clearly something odd going on around 16th mag; we've not determined what's going on here. It's possible that for bright sources, some of the flux extends outside the aperture, leading to flux loss, but I don't know why this would like to such an abrupt break. We can investigate this by considering the aperture corrections that the LSS spits out.
 
 Next, PSF photometry:
 ![](./Images/psf_mags.png)
