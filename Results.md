@@ -21,7 +21,7 @@ There's clearly something odd going on around 16th mag; we've not determined wha
 
 Next, PSF photometry:
 ![](./Images/psf_mags.png)
-This works well for stars (blue points in all plots), but a lot less well for galaxies (red points). Of course, this is somewhat to be expected. Again, there seems to be a problem with sources brighter than (input) 16th mag. It's hard to tell from this image, but it seems that all of these brightest sources have a measured PSF mag in the LSS output.
+This works well for stars (blue points in all plots), but a lot less well for galaxies (red points). Of course, this is somewhat to be expected. Again, there seems to be a problem with sources brighter than (input) 16th mag. It's hard to tell from this image, but it seems that not all of these brightest sources have a measured PSF mag in the LSS output.
 
 Finally (for now) CModel:
 ![](./Images/cmodel_mags.png)
