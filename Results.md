@@ -17,4 +17,17 @@ The following plots show the input vs. output magnitudes obtain by running LSS o
 
 First, aperture photometry using a 12 pixel diameter (i.e., ~15 arcsec diameter) aperture:
 ![](https://github.com/GOTO-OBS/obs_goto/wiki/Images/ap_mags.png)
-There's clearly something 
+There's clearly something odd going on around 16th mag; we've not determined what's going on here. It's possible that for bright sources, some of the flux extends outside the aperture, leading to flux loss, but I don't know why this would like to such an abrupt break. Any ideas?
+
+Next, PSF photometry:
+![](./Images/psf_mags.png)
+This works well for stars (blue points in all plots), but a lot less well for galaxies (red points). Of course, this is somewhat to be expected. Again, there seems to be a problem with sources brighter than (input) 16th mag. It's hard to tell from this image, but it seems that all of these brightest sources have a measured PSF mag in the LSS output.
+
+Finally (for now) CModel:
+![](./Images/cmodel_mags.png)
+We think this produces impressively good magnitudes for both stars and galaxies, with only a handful of outliers at (input) magnitudes fainter than about 16.5 mags. Most of these outliers are galaxies, and for most of them the LSS measures brighter sources than the input. Again, we have the problem of spurious measured magnitudes for sources brighter than 16th mag.
+
+In all of the above cases, there is a systematic offset between the input and measured mags. We need to investigate this further. One possibility is incorrect colour terms in our config files, which would be fairly straightfoward to check and change.
+
+We are currently working on getting the LSS working with real data. On doing so, we'll be able to run the same tests comparing measured mags against archival data.
+
