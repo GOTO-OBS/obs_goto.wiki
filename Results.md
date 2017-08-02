@@ -17,4 +17,4 @@ The following plots show the input vs. output magnitudes obtain by running LSS o
 
 First, aperture photometry using a 12 pixel diameter (i.e., ~15 arcsec diameter) aperture:
 ![](https://github.com/GOTO-OBS/obs_goto/wiki/Images/ap_mags.png)
-
+There's clearly something 
