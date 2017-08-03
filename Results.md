@@ -31,3 +31,8 @@ In all of the above cases, there is a systematic offset between the input and me
 
 We are currently working on getting the LSS working with real data. On doing so, we'll be able to run the same tests comparing measured mags against archival data.
 
+# Difference Imaging
+One of the most effective means of identifying variable and transient sources in imaging data is via the technique of Difference Imaging. This involves subtracting a reference image from the image in which one is attempting to identify variable or transient sources. The LSS has a difference imaging module that aligns, PSF-convolves and flux-matches the reference image, subtracts it, and performs positive and negative source detection and characterisation.
+
+While not really a test, I thought it may be insightful to give an example of a difference image produced by the LSS. The following shows a simulated image (`GOTO_01_20170803_0001.fits`) on the left and the resulting difference image (produced by subtracting `GOTO_01_20170803_0001.fits`, which has the same PSF, but shifted astrometrically) on the right. For the record, the latter was produced using commit [7c8419b](https://github.com/GOTO-OBS/obs_goto/commit/7c8419bb218faa56ed732bcd44fa750a4e155204) of `obs_goto`. Green and red regions indicate the positions of variable and transient sources, respectively.
+![](./Images/DiffIm.png)
