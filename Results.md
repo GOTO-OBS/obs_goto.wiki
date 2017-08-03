@@ -36,3 +36,4 @@ One of the most effective means of identifying variable and transient sources in
 
 While not really a test, I thought it may be insightful to give an example of a difference image produced by the LSS. The following shows a simulated image (`GOTO_01_20170803_0001.fits`) on the left and the resulting difference image (produced by subtracting `GOTO_01_20170803_0001.fits`, which has the same PSF, but shifted astrometrically) on the right. For the record, the latter was produced using commit [7c8419b](https://github.com/GOTO-OBS/obs_goto/commit/7c8419bb218faa56ed732bcd44fa750a4e155204) of `obs_goto`. Green and red regions indicate the positions of variable and transient sources, respectively.
 ![](./Images/DiffIm.png)
+Drag and drop the image to your machine for a larger view.
