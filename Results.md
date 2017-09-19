@@ -4,6 +4,7 @@ This pages contains the results of various tests we have performed to determine 
 
 ## Photometric accuracy
 
+### Results from simulated images
 One of the primary goals of GOTO is to accurately measure absolute and differential photometry. As such, a key test for the LSS is to assess how reliably and accurately it can measure source photometry. The LSS provides a number of methods to measure photometry. These include:
 * Aperture photometry in a range of circular apertures;
 * PSF photometry using the PSF characterised (by the LSS) from selected point sources distributed around the image;
@@ -30,6 +31,12 @@ We think this produces impressively good magnitudes for both stars and galaxies,
 In all of the above cases, there is a systematic offset between the input and measured mags. We need to investigate this further. One possibility is incorrect colour terms in our config files, which would be fairly straightfoward to check and change.
 
 We are currently working on getting the LSS working with real data. On doing so, we'll be able to run the same tests comparing measured mags against archival data.
+
+### Results from real observations
+
+As of Auguest, 2017, we've started to process and analyse data from the real images. The following is for the image **R0002279_UT1**, taken on the 26th July, 2017. We queries the SDSS for sources brighter than 21st mag (g-band) within the region covered by the GOTO observation. We then matched GOTO sources to SDSS sources to within 1 arcsec (see note below) and plotted the resulting GOTO L-band PSF photometry vs. SDSS g-band photometry (note to self: we need to check whether SDSS is PSF or aperture photometry):
+![](./Images/GOTO_vs_SDSS_PSFMag.png)
+There's clearly an offset (colour term?), but we're getting a promising one-to-once correlation. We're aware that the scatter is quite large (around 1 mag) and we're working to improve this. We're not sure how much of this scatter is due to different colour terms for different stellar types.
 
 # Difference Imaging
 One of the most effective means of identifying variable and transient sources in imaging data is via the technique of Difference Imaging. This involves subtracting a reference image from the image in which one is attempting to identify variable or transient sources. The LSS has a difference imaging module that aligns, PSF-convolves and flux-matches the reference image, subtracts it, and performs positive and negative source detection and characterisation.
