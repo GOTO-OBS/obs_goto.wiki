@@ -34,7 +34,7 @@ We are currently working on getting the LSS working with real data. On doing so,
 
 ### Results from real observations
 
-As of Auguest, 2017, we've started to process and analyse data from the real images. The following is for the image **r0002279\_UT1**, taken on the 26th July, 2017. We queried the SDSS for sources brighter than 21st mag (g-band) within the region covered by the GOTO observation. We then matched GOTO sources to SDSS sources to within 1 arcsec (see note below) and plotted the resulting GOTO L-band PSF photometry vs. SDSS g-band photometry (note to self: we need to check whether SDSS is PSF or aperture photometry):
+As of August, 2017, we've started to process and analyse data from the real images. The following is for the image **r0002279\_UT1**, taken on the 26th July, 2017. We queried the SDSS for sources brighter than 21st mag (g-band) within the region covered by the GOTO observation. We then matched GOTO sources to SDSS sources to within 1 arcsec (see note below) and plotted the resulting GOTO L-band PSF photometry vs. SDSS g-band photometry (note to self: we need to check whether SDSS is PSF or aperture photometry):
 ![](./Images/GOTO_vs_SDSS_PSFMag.png)
 There's clearly an offset (colour correction?), but we're getting a promising one-to-once correlation. We're aware that the scatter is quite large (around 1 mag) and we're working to improve this. We're not sure how much of this scatter is due to different colour correction for different stellar types. Further, the standards used for photometric calibration are in g-band, so their colours will also be another source of uncertainty.
 
