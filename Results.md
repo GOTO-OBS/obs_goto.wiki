@@ -40,7 +40,7 @@ There's clearly an offset (colour correction?), but we're getting a promising on
 
 In the meantime, we can determine the accuracy of the photometry independently of colour corrections by comparing GOTO observations of the same patch of sky on two different occasions. In the following figures, we compare L-band PSF photometry from r0002279\_UT1 against that from r0002280\_UT1 (both taken on 2017-07-26). We use a simple 1-arcsec matching radius to match sources, which results in 6495 of the 10460 sources in r0002279\_UT1 being matched (the low matching fraction is due to the elongation of the sources in the outer regions, which causes the stack to detect two separate sources; all the 1-arcsec matches are within the central few degrees). PSF photometry vs. PSF photometry plot below:
 ![](./Images/mags_2280_vs_2279.png)
-As you can see, a lot of the scatter that arises from comparing to SDSS has gone, which is consistent (but not yet confirmation) that a lot of the scatter in the former is due to colour corrections. To give a beter sense of the size of the photometric uncertainties, we plot the histogram of magnitude differences between the two frames below:
+As you can see, a lot of the scatter that arises from comparing to SDSS has gone, which is consistent with (but not yet confirmation of) a lot of the scatter in the former being due to unknown colour corrections. To give a better sense of the size of the photometric uncertainties, we plot the histogram of magnitude differences between the two frames below:
 ![](./Images/mags_diff_hist.png)
 We find that 80.3\% of sources lie within +\/- 0.2 mags.
 
