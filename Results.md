@@ -44,7 +44,13 @@ As you can see, a lot of the scatter that arises from comparing to SDSS has gone
 ![](./Images/mags_diff_hist.png)
 We find that 80.3\% of sources lie within +\/- 0.2 mags.
 
-The next challanges are to compare model mags and try to figure out how to deal with colour corrections so we can have reliable absolute photometry.
+With the current poor focus toward the edges of the image, we decided to investigate whether the scatter in the measured mags between two observations differs as a function of position of source. For this, we compare sources within the central region (shown as blue points in the following image) against those in the outskirts (red points in the following image):
+![](./Images/central1.png)
+
+The corresponding PSF mag vs. PSF mag plot for those (colour-coded as above) is shown below:
+![](./Images/central_psf1.png)
+
+It's clear from this that there is far more scatter among sources in the outskirts of the image compared to those in the centre. We'll try to see whether this can be improved via the software, although I suspect that the only was we'll be able to improve this significantly is via a hardware fix.
 
 # Difference Imaging
 One of the most effective means of identifying variable and transient sources in imaging data is via the technique of Difference Imaging. This involves subtracting a reference image from the image in which one is attempting to identify variable or transient sources. The LSS has a difference imaging module that aligns, PSF-convolves and flux-matches the reference image, subtracts it, and performs positive and negative source detection and characterisation.
