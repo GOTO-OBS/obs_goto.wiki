@@ -56,7 +56,7 @@ Following the success we had focussing on the central regions, we've made a few 
 
 ![](./Images/Central_Mag_vs_mag.png)
 
-The scatter around the 1 to 1 line appear to be the same for all three at brighter mags. LSST PSF photometry has the tightest relation at mags fainter than about 16. It's not clear in this plot, but the gotophot points stop at around 18th mag, whereas the LSST stack measures to about 20th mag (albeit with quite large scatter); is this due to a high sigma cut in gotophot? We used a 5-sigma cut in the LSST stack. Finally, although not shown in this plot, the LSS is now measuring mags for far brighter sources than previously; down to around 9.5 mags.
+The scatter around the 1 to 1 line appear to be the same for all three at brighter mags. LSST PSF photometry has the tightest relation at mags fainter than about 16. It's not clear in this plot, but the gotophot points stop at around 18th mag, whereas the LSST stack measures to about 20th mag (albeit with quite large scatter); is this due to a high sigma cut in gotophot? We used a 5-sigma cut in the LSS. Finally, although not shown in this plot, the LSS is now measuring mags for far brighter sources than previously; down to around 9.5 mags.
 
 # Difference Imaging
 One of the most effective means of identifying variable and transient sources in imaging data is via the technique of Difference Imaging. This involves subtracting a reference image from the image in which one is attempting to identify variable or transient sources. The LSS has a difference imaging module that aligns, PSF-convolves and flux-matches the reference image, subtracts it, and performs positive and negative source detection and characterisation.
