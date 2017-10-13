@@ -53,6 +53,7 @@ The corresponding PSF mag vs. PSF mag plot for those (colour-coded as above) is 
 It's clear from this that there is far more scatter among sources in the outskirts of the image compared to those in the centre. We'll try to see whether this can be improved via the software, although I suspect that the only was we'll be able to improve this significantly is via a hardware fix.
 
 *Update 13 October, 2017*
+
 Following the success we had focussing on the central regions, we've made a few adjustments -- specifically on detection and deblending -- to see whether things can be improved further. The results are shown below for LSST PSF photometry (green), LSST aperture photometry (blue) and gotopho (red):
 
 ![](./Images/Central_Mag_vs_mag.png)
