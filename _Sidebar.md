@@ -9,3 +9,5 @@
 [Accessing data](https://github.com/GOTO-OBS/obs_goto/wiki/Accessing-Data)
 
 [Results](https://github.com/GOTO-OBS/obs_goto/wiki/Results)
+
+[Difference-Imaging](https://github.com/GOTO-OBS/obs_goto/wiki/Difference-Imaging)
