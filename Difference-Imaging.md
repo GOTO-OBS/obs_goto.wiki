@@ -16,6 +16,6 @@ Our first output is:
 
 The second output is the same difference exposure but now we convolve science image by its PSF before PSF-matching:
 
-![](https://github.com/GOTO-OBS/obs_goto/wiki/Images/diffexp_noPC.png)
+![](https://github.com/GOTO-OBS/obs_goto/wiki/Images/diffexp_PC.png)
 
 When we are using the doPreConvolve, the detections catalogue seems to be more accurate.
