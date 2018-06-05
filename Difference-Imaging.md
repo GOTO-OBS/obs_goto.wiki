@@ -26,7 +26,7 @@ An example of the matched exposure (astrometrically aligned and PSF-matched temp
 
 ![](https://github.com/GOTO-OBS/obs_goto/wiki/Images/matchexp_noPC_vs_PC.png)
 
-###Extended Objects
+### Extended Objects
 
 In many cases, stack seems to do a good job and removes the object completely:
 
