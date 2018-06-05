@@ -25,3 +25,13 @@ When we are using the doPreConvolve, the detections catalogue seems to be more a
 An example of the matched exposure (astrometrically aligned and PSF-matched template exposure) created by the LSST stack software without and with doPreConvolve:
 
 ![](https://github.com/GOTO-OBS/obs_goto/wiki/Images/matchexp_noPC_vs_PC.png)
+
+###Extended Objects
+
+In many cases, stack seems to do a good job and removes the object completely:
+
+![](https://github.com/GOTO-OBS/obs_goto/wiki/Images/galaxy1.png)
+
+There are other cases, however, where we get residuals. That depends on the brightness but if the galaxy is at the good PSF region or not.
+
+![](https://github.com/GOTO-OBS/obs_goto/wiki/Images/galaxy2.png)
