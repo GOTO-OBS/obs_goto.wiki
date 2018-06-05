@@ -19,3 +19,5 @@ The second output is the same difference exposure but now we convolve science im
 ![](https://github.com/GOTO-OBS/obs_goto/wiki/Images/diffexp_PC.png)
 
 When we are using the doPreConvolve, the detections catalogue seems to be more accurate.
+
+![](https://github.com/GOTO-OBS/obs_goto/wiki/Images/detections_noPC_vs_PC.png)
