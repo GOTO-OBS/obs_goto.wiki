@@ -1,4 +1,4 @@
-#Difference Imaging examples from the LSST Software Stack
+# Difference Imaging examples from the LSST Software Stack
 
 The frames are from the Virgo_survey_T28 field for UT2.
 
