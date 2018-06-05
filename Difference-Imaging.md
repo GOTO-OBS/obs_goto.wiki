@@ -2,14 +2,18 @@
 
 The frames are from the Virgo_survey_T28 field for UT2.
 
-Science Frame:
+Science Frame (17/04/2018):
 
 ![](https://github.com/GOTO-OBS/obs_goto/wiki/Images/calexp_science_VST28.png)
 
-Reference Frame:
+Reference Frame (15/04/2018):
 
 ![](https://github.com/GOTO-OBS/obs_goto/wiki/Images/calexp_reference_VST28.png)
 
 Our first output is:
 
 ![](https://github.com/GOTO-OBS/obs_goto/wiki/Images/diffexp_noPC.png)
+
+The second output is the same difference exposure but now we convolve science image by its PSF before PSF-matching.
+
+![](https://github.com/GOTO-OBS/obs_goto/wiki/Images/diffexp_PC.png)
