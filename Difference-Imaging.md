@@ -14,7 +14,7 @@ Our first output is:
 
 ![](https://github.com/GOTO-OBS/obs_goto/wiki/Images/diffexp_noPC.png)
 
-The second output is the same difference exposure but now we convolve science image by its PSF before PSF-matching.
+The second output is the same difference exposure but now we convolve science image by its PSF before PSF-matching:
 
 ![](https://github.com/GOTO-OBS/obs_goto/wiki/Images/diffexp_PC.png)
 
