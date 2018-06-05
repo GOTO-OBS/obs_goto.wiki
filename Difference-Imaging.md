@@ -32,6 +32,6 @@ In many cases, stack seems to do a good job and removes the object completely:
 
 ![](https://github.com/GOTO-OBS/obs_goto/wiki/Images/galaxy1.png)
 
-There are other cases, however, where we get residuals. That depends on the brightness but if the galaxy is at the good PSF region or not.
+There are other cases, however, where we get residuals. That depends on the brightness but also if the galaxy is at the good PSF region or not.
 
 ![](https://github.com/GOTO-OBS/obs_goto/wiki/Images/galaxy2.png)
