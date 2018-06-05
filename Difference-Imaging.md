@@ -21,3 +21,7 @@ The second output is the same difference exposure but now we convolve science im
 When we are using the doPreConvolve, the detections catalogue seems to be more accurate.
 
 ![](https://github.com/GOTO-OBS/obs_goto/wiki/Images/detections_noPC_vs_PC.png)
+
+An example of the matched exposure (astrometrically aligned and PSF-matched template exposure) created by the LSST stack software without and with doPreConvolve:
+
+![](https://github.com/GOTO-OBS/obs_goto/wiki/Images/matchexp_noPC_vs_PC.png)
